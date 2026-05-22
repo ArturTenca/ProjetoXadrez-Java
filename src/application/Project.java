@@ -1,9 +1,14 @@
 package application;
 
+import chess.ChessMatch;
+
 public class Project {
 
 	public static void main(String[] args) {
-		System.out.println("Hello");
+		
+		ChessMatch match = new ChessMatch();
+		
+		UI.printBoard(match.getPieces());
 	}
 
 }
